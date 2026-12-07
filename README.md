@@ -1,2 +1,0 @@
-# ADIVINALO
-Juego de adivinar 
